@@ -4,7 +4,7 @@ TinyCLR driver for the Fujitsu MB85RC256V 32-Kbit I2C FRAM.
 
 ## Requirements
 
-- .NET and TinyCLR OS 3.0.3.1000
+- .NET and TinyCLR OS 3.0.4.1000
 
 ## Usage
 
@@ -30,4 +30,4 @@ The `App` project contains a hardware smoke test for addresses `0x56` and `0x57`
 
 ## TinyCLR OS
 
-Designed for embedded development using .NET and TinyCLR OS 3.0.3.1000.
+Designed for embedded development using .NET and TinyCLR OS 3.0.4.1000.
